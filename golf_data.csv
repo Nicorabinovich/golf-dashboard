@@ -1,0 +1,136 @@
+date,course,score_type,holes_played,half_played,total_score,out_total,in_total,par,out_putts,in_putts,total_putts,fairways_pct,gir_pct,sand_shots,penalties,hole_1,hole_2,hole_3,hole_4,hole_5,hole_6,hole_7,hole_8,hole_9,hole_10,hole_11,hole_12,hole_13,hole_14,hole_15,hole_16,hole_17,hole_18,filename
+2019-07-08,Mayling Club De Campo,STABLEFORD,18,both,118,64,54,,,,,,,,,8,10,8,3,11,6,7,4,7,5,5,4,9,8,6,6,7,4,Heres your Hole19 scorecard You shot 118 at Mayling Club De Campo.pdf
+2019-09-07,Carmelo Golf Club,STABLEFORD,9,in,57,0,57,,,,,,,,,,,,,,,,,,7,6,4,5,8,5,8,5,9,Heres your Hole19 scorecard You shot 57 at Carmelo Golf Club.pdf
+2019-09-08,Carmelo Golf Club,STABLEFORD,9,in,59,0,59,,,,,,,,,,,,,,,,,,8,8,8,4,7,6,7,5,6,Heres your Hole19 scorecard You shot 59 at Carmelo Golf Club.pdf
+2019-09-13,Club de Campo Los Pinguinos,STABLEFORD,18,both,97,49,48,,,,,,,,,5,8,2,4,7,3,8,6,6,5,7,4,5,5,4,9,3,6,Heres your Hole19 scorecard You shot 97 at Club de Campo Los Pinguinos.pdf
+2019-10-13,Martindale Country Club,STABLEFORD,18,both,112,59,53,,,,,,,,,5,6,7,5,6,6,9,8,7,6,5,7,6,6,5,6,7,5,Heres your Hole19 scorecard You shot 112 at Martindale Country Club.pdf
+2019-10-26,Pacheco Golf Club,STABLEFORD,18,both,98,48,50,,,,,,,,,6,8,4,6,5,3,5,6,5,5,6,5,6,4,6,5,7,6,Heres your Hole19 scorecard You shot 98 at Pacheco Golf Club.pdf
+2020-01-03,La Barra GC,STROKE PLAY,18,both,119,62,57,72,,,,,,,,8,6,9,6,5,9,8,6,5,6,7,9,5,5,7,6,5,7,Heres your Hole19 scorecard You shot 119 at La Barra GC.pdf
+2020-01-07,La Barra GC,STROKE PLAY,18,both,116,55,61,72,,,,,,,,5,5,7,5,5,7,10,5,6,7,6,10,6,7,10,6,4,5,Heres your Hole19 scorecard You shot 116 at La Barra GC.pdf
+2020-01-13,Club del Lago Golf (Circuito A),STROKE PLAY,18,both,103,51,52,73,,,,,,,,7,7,4,5,6,6,7,4,5,8,4,7,7,6,5,7,3,5,Heres your Hole19 scorecard You shot 103 at Club del Lago Golf Circuito A.pdf
+2020-01-26,Martindale Country Club,STROKE PLAY,18,both,105,50,55,72,,,,,,,,5,6,6,5,7,4,5,7,5,5,4,9,5,5,4,6,9,8,Heres your Hole19 scorecard You shot 105 at Martindale Country Club.pdf
+2020-02-01,Martindale Country Club,STROKE PLAY,18,both,101,51,50,72,,,,,,,,4,7,7,4,9,5,5,5,5,4,3,9,6,6,5,6,5,6,Heres your Hole19 scorecard You shot 101 at Martindale Country Club.pdf
+2020-02-08,Martindale Country Club,STROKE PLAY,18,both,115,57,58,72,,,,,,,,6,6,9,7,7,4,7,5,6,7,7,8,8,5,6,6,6,5,Heres your Hole19 scorecard You shot 115 at Martindale Country Club.pdf
+2020-02-22,Tortugas Country Club,STROKE PLAY,18,both,103,51,52,,,,,,,,,4,8,5,5,5,7,4,5,8,5,8,6,5,7,5,5,7,4,Heres your Hole19 scorecard You shot 103 at Tortugas Country Club.pdf
+2020-02-25,Martindale Country Club,STROKE PLAY,18,both,103,50,53,,,,,,,,,5,5,5,6,6,7,5,6,5,7,4,6,6,5,3,7,9,6,Heres your Hole19 scorecard You shot 103 at Martindale Country Club.pdf
+2020-02-29,Pacheco Golf Club,STROKE PLAY,18,both,103,56,47,,,,,,,,,5,9,7,5,5,6,6,7,6,4,6,7,6,3,5,5,5,6,Heres your Hole19 scorecard You shot 103 at Pacheco Golf Club.pdf
+2020-03-07,Martindale Country Club,STROKE PLAY,18,both,114,57,57,,,,,,,,,8,5,6,5,6,6,8,7,6,7,6,6,7,8,4,6,8,5,Heres your Hole19 scorecard You shot 114 at Martindale Country Club.pdf
+2020-03-08,Martindale Country Club,STROKE PLAY,18,both,100,49,51,,,,,,,,,5,4,9,4,6,4,7,6,4,7,7,7,5,6,4,5,5,5,Heres your Hole19 scorecard You shot 100 at Martindale Country Club.pdf
+2020-09-22,Martindale Country Club,STROKE PLAY,18,both,115,64,51,,,,,,,,,9,7,8,7,6,8,9,5,5,5,4,8,6,6,3,5,7,7,Heres your Hole19 scorecard You shot 115 at Martindale Country Club 1.pdf
+2020-09-23,Martindale Country Club,STROKE PLAY,18,both,105,56,49,,,,,,,,,6,8,9,6,6,4,8,5,4,7,5,6,5,4,5,4,9,4,Heres your Hole19 scorecard You shot 105 at Martindale Country Club 1.pdf
+2020-10-01,Martindale Country Club,STROKE PLAY,18,both,109,52,57,,,,,,,,,7,5,7,5,7,5,5,5,6,5,5,9,8,8,5,4,6,7,Heres your Hole19 scorecard You shot 109 at Martindale Country Club.pdf
+2020-11-12,Martindale Country Club,STROKE PLAY,18,both,106,57,49,,,,,,,,,5,6,7,4,7,6,6,8,8,4,4,7,6,5,3,6,7,7,Heres your Hole19 scorecard You shot 106 at Martindale Country Club.pdf
+2020-11-20,Martindale Country Club,STROKE PLAY,18,both,97,50,47,,,,,,,,,6,6,6,4,6,3,7,6,6,4,5,6,5,4,5,5,7,6,Heres your Hole19 scorecard You shot 97 at Martindale Country Club.pdf
+2020-12-07,Martindale Country Club,STROKE PLAY,18,both,113,58,55,,,,,,,,,6,6,8,6,5,8,7,5,7,7,8,8,5,6,4,5,6,6,Heres your Hole19 scorecard You shot 113 at Martindale Country Club.pdf
+2021-02-16,Arelauquen Golf & Country Club,STROKE PLAY,18,both,106,54,52,,,,,,,,,9,6,3,6,7,6,6,4,7,7,7,5,7,5,4,7,5,5,Heres your Hole19 scorecard You shot 106 at Arelauquen Golf  Country Club.pdf
+2021-02-19,Arelauquen Golf & Country Club,STROKE PLAY,18,both,102,50,52,,,,,,,,,5,7,3,7,7,5,5,4,7,4,5,7,4,8,4,8,7,5,Heres your Hole19 scorecard You shot 102 at Arelauquen Golf  Country Club.pdf
+2021-03-13,Martindale Country Club,STROKE PLAY,18,both,110,52,58,,,,,,,,,5,5,7,6,6,7,6,5,5,7,5,10,5,5,5,6,8,7,Heres your Hole19 scorecard You shot 110 at Martindale Country Club.pdf
+2022-01-06,Cantegril Country Club,STROKE PLAY,18,both,112,59,53,,,,,,,,,9,6,9,9,4,7,6,4,5,8,7,6,6,4,5,8,4,5,Heres your Hole19 scorecard You shot 112 at Cantegril Country Club.pdf
+2022-01-07,La Barra GC,STROKE PLAY,18,both,113,55,58,,,,,,,,,7,5,8,4,7,7,7,5,5,6,8,7,5,6,6,6,6,8,Heres your Hole19 scorecard You shot 113 at La Barra GC.pdf
+2022-01-12,La Barra GC,STROKE PLAY,18,both,112,57,55,,,,,,,,,5,7,8,8,5,5,7,4,8,6,7,9,5,6,5,5,4,8,Heres your Hole19 scorecard You shot 112 at La Barra GC.pdf
+2023-01-05,La Barra GC,STROKE PLAY,18,both,118,51,67,,,,,,,,,6,4,9,5,5,6,6,5,5,4,9,9,7,8,7,9,5,9,Heres your Hole19 scorecard You shot 118 at La Barra GC.pdf
+2023-01-12,La Barra GC,STROKE PLAY,18,both,103,52,51,,,,,,,,,5,5,7,4,6,5,8,6,6,6,5,8,4,6,5,5,4,8,Heres your Hole19 scorecard You shot 103 at La Barra GC.pdf
+2023-09-16,Olivos Golf Club (Azul),STROKE PLAY,9,out,56,56,0,,,,,,,,,8,5,6,8,5,7,6,5,6,,,,,,,,,,Heres your Hole19 scorecard You shot 56 at Olivos Golf Club Azul.pdf
+2023-09-16,Olivos Golf Club (Blanca),STROKE PLAY,9,out,60,60,0,,,,,,,,,8,5,7,6,7,8,6,7,6,,,,,,,,,,Heres your Hole19 scorecard You shot 60 at Olivos Golf Club Blanca.pdf
+2024-01-26,Martindale Country Club,STROKE PLAY,18,both,107,52,55,,12,12,24,,,,,6,7,8,3,6,5,6,5,6,6,2,8,5,8,6,6,8,6,Heres your Hole19 scorecard You shot 107 at Martindale Country Club.pdf
+2024-06-14,Martindale Country Club,STROKE PLAY,18,both,82,58,24,59,12,8,20,,,,,8,7,8,4,6,6,6,6,7,4,3,5,4,4,4,,,,Heres your Hole19 scorecard You shot 82 at Martindale Country Club.pdf
+2024-07-09,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,104,49,55,,12,11,23,,,,,7,3,4,8,3,9,5,4,6,7,6,6,5,7,5,5,8,6,Heres your Hole19 scorecard You shot 104 at Olivos Golf Club AzulBlanca.pdf
+2024-07-13,Olivos Golf Club (Azul),STROKE PLAY,9,out,51,51,0,35,12,,12,,,,,6,6,8,9,4,5,5,2,6,,,,,,,,,,Heres your Hole19 scorecard You shot 51 at Olivos Golf Club Azul.pdf
+2024-07-27,Club De Polo y Equitacion San Cristobal,STROKE PLAY,18,both,111,55,56,,12,12,24,,,,,6,9,6,5,5,4,8,6,6,6,7,7,4,8,5,5,8,6,Heres your Hole19 scorecard You shot 111 at Club De Polo y Equitacion San Cristobal 18.pdf
+2024-08-09,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,107,52,55,,12,11,23,,,,,6,5,7,3,5,6,5,10,5,6,6,7,5,8,6,5,5,7,Heres your Hole19 scorecard You shot 107 at Olivos Golf Club BlancaColorada 1.pdf
+2024-08-17,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,100,49,51,,12,11,23,,,,,7,4,5,8,3,5,4,5,8,9,6,6,4,5,5,4,7,5,Heres your Hole19 scorecard You shot 100 at Olivos Golf Club AzulBlanca 2.pdf
+2024-08-24,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,108,55,53,,12,11,23,,,,,7,4,5,8,4,8,6,4,9,6,6,6,5,7,8,3,7,5,Heres your Hole19 scorecard You shot 108 at Olivos Golf Club AzulBlanca.pdf
+2024-09-07,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,102,47,55,,12,11,23,,,,,7,5,5,6,5,4,6,3,6,8,6,6,7,6,8,3,6,5,Heres your Hole19 scorecard You shot 102 at Olivos Golf Club AzulBlanca.pdf
+2024-09-28,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,106,51,55,,12,11,23,,,,,8,5,4,6,6,8,4,6,4,5,7,5,6,8,8,6,4,6,Heres your Hole19 scorecard You shot 106 at Olivos Golf Club BlancaColorada.pdf
+2024-10-05,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,99,46,53,71,12,11,23,,,,,6,4,5,8,4,7,4,3,5,6,6,4,4,6,5,5,9,8,Heres your Hole19 scorecard You shot 99 at Olivos Golf Club AzulBlanca.pdf
+2024-11-03,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,96,48,48,71,12,11,23,,,,,8,4,6,7,4,6,4,3,6,8,4,5,5,6,4,5,6,5,Heres your Hole19 scorecard You shot 96 at Olivos Golf Club AzulBlanca.pdf
+2024-11-05,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,98,48,50,71,14,14,28,,,,,5,4,4,7,5,6,5,3,9,6,7,6,5,5,5,4,7,5,Heres your Hole19 scorecard You shot 98 at Olivos Golf Club AzulBlanca.pdf
+2024-11-09,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,100,53,47,,14,14,28,,,,,7,7,6,4,5,7,5,6,6,4,6,6,3,6,8,4,4,6,Heres your Hole19 scorecard You shot 100 at Olivos Golf Club BlancaColorada 1.pdf
+2024-11-12,Nordelta Golf Club,STROKE PLAY,18,both,101,53,48,,15,14,29,,,,,7,2,6,7,4,5,9,7,6,6,6,4,6,5,5,2,8,6,Heres your Hole19 scorecard You shot 101 at Nordelta Golf Club.pdf
+2024-11-18,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,104,53,51,,12,11,23,,,,,7,5,6,9,6,4,5,4,7,8,5,7,3,6,5,4,7,6,Heres your Hole19 scorecard You shot 104 at Olivos Golf Club AzulBlanca 1.pdf
+2024-12-14,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,104,45,59,,12,11,23,,,,,6,3,5,6,5,5,6,4,5,7,6,8,7,6,7,5,7,6,Heres your Hole19 scorecard You shot 104 at Olivos Golf Club AzulBlanca 2.pdf
+2024-12-24,La Barra GC,STROKE PLAY,18,both,96,52,44,72,14,13,27,,,,,6,5,6,3,5,8,8,4,7,5,3,7,4,5,4,5,5,6,Heres your Hole19 scorecard You shot 96 at La Barra GC.pdf
+2024-12-26,La Barra GC,STROKE PLAY,18,both,102,49,53,,13,13,26,,,,,5,2,5,5,5,5,10,6,6,5,6,8,3,5,7,4,8,7,Heres your Hole19 scorecard You shot 102 at La Barra GC.pdf
+2024-12-31,La Barra GC,STROKE PLAY,18,both,106,59,47,,12,11,23,,,,,9,4,9,6,5,8,7,6,5,5,6,6,4,4,6,5,5,6,Heres your Hole19 scorecard You shot 106 at La Barra GC.pdf
+2025-01-07,Cantegril Country Club,STROKE PLAY,18,both,103,50,53,,12,11,23,,,,,6,5,7,9,4,5,5,5,4,5,5,6,7,4,8,8,3,7,Heres your Hole19 scorecard You shot 103 at Cantegril Country Club.pdf
+2025-01-13,La Barra GC,STROKE PLAY,18,both,103,50,53,,12,11,23,,,,,5,5,7,3,4,5,7,8,6,5,6,8,3,5,8,8,3,7,Heres your Hole19 scorecard You shot 103 at La Barra GC 1.pdf
+2025-01-17,Olivos Golf Club (Azul),STROKE PLAY,9,out,50,50,0,35,12,,12,,,,,5,5,4,8,5,7,5,5,6,,,,,,,,,,Heres your Hole19 scorecard You shot 50 at Olivos Golf Club Azul.pdf
+2025-01-18,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,100,51,49,,12,11,23,,,,,4,4,5,7,3,8,7,6,7,6,5,5,4,6,6,6,6,5,Heres your Hole19 scorecard You shot 100 at Olivos Golf Club AzulBlanca.pdf
+2025-01-25,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,102,50,52,,12,11,23,,,,,6,4,7,8,4,4,5,5,7,8,7,5,3,5,6,4,8,6,Heres your Hole19 scorecard You shot 102 at Olivos Golf Club AzulBlanca 1.pdf
+2025-01-31,Olivos Golf Club (Azul),STROKE PLAY,9,out,50,50,0,35,12,,12,,,,,6,6,6,6,4,4,6,6,6,,,,,,,,,,Heres your Hole19 scorecard You shot 50 at Olivos Golf Club Azul 1.pdf
+2025-02-01,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,99,52,47,71,12,11,23,,,,,6,4,7,7,3,8,4,4,9,6,5,7,5,4,5,4,5,6,Heres your Hole19 scorecard You shot 99 at Olivos Golf Club AzulBlanca 1.pdf
+2025-02-07,Olivos Golf Club (Azul),STROKE PLAY,9,out,50,50,0,35,12,,12,,,,,8,4,5,6,3,7,4,6,7,,,,,,,,,,Heres your Hole19 scorecard You shot 50 at Olivos Golf Club Azul 2.pdf
+2025-02-15,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,98,45,53,71,12,11,23,,,,,6,3,4,6,3,6,6,4,7,7,5,8,6,7,5,4,6,5,Heres your Hole19 scorecard You shot 98 at Olivos Golf Club AzulBlanca 1.pdf
+2025-02-22,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,100,49,51,,12,11,23,,,,,7,3,6,8,4,5,5,4,7,6,6,6,3,8,5,4,7,6,Heres your Hole19 scorecard You shot 100 at Olivos Golf Club AzulBlanca 1.pdf
+2025-03-09,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,97,44,53,71,12,11,23,,,,,6,3,5,7,2,6,5,4,6,7,5,7,3,7,6,5,8,5,Heres your Hole19 scorecard You shot 97 at Olivos Golf Club AzulBlanca.pdf
+2025-03-15,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,106,53,53,,12,11,23,,,,,6,3,8,7,3,7,5,7,7,6,5,6,5,5,6,4,10,6,Heres your Hole19 scorecard You shot 106 at Olivos Golf Club AzulBlanca.pdf
+2025-03-21,Olivos Golf Club (Blanca),STROKE PLAY,9,out,52,52,0,36,12,,12,,,,,6,4,6,6,6,7,4,7,6,,,,,,,,,,Heres your Hole19 scorecard You shot 52 at Olivos Golf Club Blanca.pdf
+2025-03-22,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,91,43,48,71,12,11,23,,,,,5,3,5,6,4,5,4,4,7,6,4,6,5,7,5,4,6,5,Heres your Hole19 scorecard You shot 91 at Olivos Golf Club AzulBlanca.pdf
+2025-03-29,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,103,48,55,,12,11,23,,,,,6,4,4,7,4,9,5,4,5,5,8,7,5,7,7,4,7,5,Heres your Hole19 scorecard You shot 103 at Olivos Golf Club AzulBlanca.pdf
+2025-04-04,Martindale Country Club (18),STROKE PLAY,18,both,106,57,49,,12,12,24,,,,,7,7,7,5,8,4,7,6,6,5,4,7,5,6,5,5,6,6,Heres your Hole19 scorecard You shot 106 at Martindale Country Club 18.pdf
+2025-04-12,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,102,49,53,,12,11,23,,,,,7,6,5,4,7,5,4,6,5,5,7,6,6,7,7,5,3,7,Heres your Hole19 scorecard You shot 102 at Olivos Golf Club BlancaColorada 3.pdf
+2025-04-17,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,101,53,48,,12,11,23,,,,,7,7,4,4,5,8,4,7,7,4,6,6,4,6,6,5,5,6,Heres your Hole19 scorecard You shot 101 at Olivos Golf Club BlancaColorada.pdf
+2025-04-19,Olivos Golf Club (Blanca-Colorada),STABLEFORD,18,both,107,57,50,,12,11,23,,,,,7,6,8,4,8,8,4,7,5,5,8,6,3,5,7,5,5,6,Heres your Hole19 scorecard You shot 107 at Olivos Golf Club BlancaColorada 2.pdf
+2025-04-26,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,102,51,51,,12,11,23,,,,,6,6,6,4,6,6,4,7,6,3,7,7,3,6,7,6,6,6,Heres your Hole19 scorecard You shot 102 at Olivos Golf Club BlancaColorada 4.pdf
+2025-05-01,Olivos Golf Club (Blanca-Colorada),STABLEFORD,18,both,106,56,50,,12,11,23,,,,,6,7,6,4,9,7,5,7,5,5,7,5,4,6,7,5,3,8,Heres your Hole19 scorecard You shot 106 at Olivos Golf Club BlancaColorada 1.pdf
+2025-05-22,Normandy Shores Golf Club,STABLEFORD,18,both,107,56,51,,12,12,24,,,,,7,5,6,7,4,8,7,4,8,6,7,6,6,3,5,7,4,7,Heres your Hole19 scorecard You shot 107 at Normandy Shores Golf Club.pdf
+2025-05-30,Olivos Golf Club (Blanca),STROKE PLAY,9,out,54,54,0,36,23,,23,,,,,8,8,6,4,7,6,4,6,5,,,,,,,,,,Heres your Hole19 scorecard You shot 54 at Olivos Golf Club Blanca.pdf
+2025-05-31,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,107,55,52,,6,6,12,,,,,7,8,6,5,6,6,4,5,8,6,7,6,4,6,6,6,4,7,Heres your Hole19 scorecard You shot 107 at Olivos Golf Club BlancaColorada 3.pdf
+2025-06-07,Olivos Golf Club (Azul-Colorada),STROKE PLAY,9,out,55,55,0,35,12,,12,,,,,9,3,5,7,5,6,7,5,8,,,,,,,,,,Heres your Hole19 scorecard You shot 55 at Olivos Golf Club AzulColorada.pdf
+2025-06-07,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,9,in,57,0,57,36,12,11,11,,,,,,,,,,,,,,4,6,8,2,7,9,9,4,8,Heres your Hole19 scorecard You shot 57 at Olivos Golf Club BlancaColorada.pdf
+2025-06-12,Olivos Golf Club (Blanca),STROKE PLAY,9,out,55,55,0,36,12,,12,,,,,9,7,6,3,7,6,4,7,6,,,,,,,,,,Heres your Hole19 scorecard You shot 55 at Olivos Golf Club Blanca.pdf
+2025-06-16,Olivos Golf Club (Azul-Colorada),STROKE PLAY,18,both,104,49,55,,12,11,23,,,,,7,6,7,5,4,5,4,3,8,4,7,8,4,7,7,6,6,6,Heres your Hole19 scorecard You shot 104 at Olivos Golf Club AzulColorada.pdf
+2025-06-20,Olivos Golf Club (Azul-Colorada),STROKE PLAY,18,both,104,51,53,,12,11,23,,,,,8,4,7,7,4,5,6,4,6,4,6,6,4,7,8,6,5,7,Heres your Hole19 scorecard You shot 104 at Olivos Golf Club AzulColorada 1.pdf
+2025-06-21,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,106,53,53,,12,11,23,,,,,8,6,8,5,5,6,3,7,5,5,7,7,4,7,7,6,3,7,Heres your Hole19 scorecard You shot 106 at Olivos Golf Club BlancaColorada 2.pdf
+2025-07-04,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,99,50,49,72,12,11,23,,,,,6,4,7,4,6,7,3,7,6,6,5,5,3,5,7,5,5,8,Heres your Hole19 scorecard You shot 99 at Olivos Golf Club BlancaColorada.pdf
+2025-07-05,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,106,53,53,,12,11,23,,,,,7,4,6,6,5,8,6,5,6,6,6,6,6,7,5,5,8,4,Heres your Hole19 scorecard You shot 106 at Olivos Golf Club AzulBlanca 1.pdf
+2025-07-09,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,111,58,53,,12,11,23,,,,,8,6,7,5,8,7,2,7,8,5,7,7,4,5,7,5,6,7,Heres your Hole19 scorecard You shot 111 at Olivos Golf Club BlancaColorada.pdf
+2025-07-12,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,99,50,49,72,12,11,23,,,,,8,5,5,4,5,7,3,7,6,3,5,4,4,8,8,6,5,6,Heres your Hole19 scorecard You shot 99 at Olivos Golf Club BlancaColorada 1.pdf
+2025-07-18,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,100,50,50,,12,11,23,,,,,7,5,7,4,5,5,3,8,6,4,6,7,4,7,6,5,3,8,Heres your Hole19 scorecard You shot 100 at Olivos Golf Club BlancaColorada 2.pdf
+2025-08-02,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,104,51,53,,12,11,23,,,,,5,6,6,6,6,5,4,7,6,5,8,6,3,6,7,5,4,9,Heres your Hole19 scorecard You shot 104 at Olivos Golf Club BlancaColorada.pdf
+2025-08-09,Olivos Golf Club (Azul-Colorada),STROKE PLAY,18,both,93,42,51,71,12,11,23,,,,,4,3,4,7,5,5,5,4,5,5,6,6,4,5,5,8,6,6,Heres your Hole19 scorecard You shot 93 at Olivos Golf Club AzulColorada.pdf
+2025-08-15,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,97,47,50,72,12,11,23,,,,,6,5,5,5,5,5,3,7,6,4,9,8,4,4,5,5,4,7,Heres your Hole19 scorecard You shot 97 at Olivos Golf Club BlancaColorada 1.pdf
+2025-08-16,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,103,54,49,,12,11,23,,,,,8,7,7,4,7,8,4,5,4,4,6,5,5,7,6,6,4,6,Heres your Hole19 scorecard You shot 103 at Olivos Golf Club BlancaColorada 1.pdf
+2025-08-30,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,99,52,47,71,12,11,23,,,,,8,3,4,9,3,6,6,6,7,5,5,6,2,6,6,5,6,6,Heres your Hole19 scorecard You shot 99 at Olivos Golf Club AzulBlanca 2.pdf
+2025-09-05,Tortugas Country Club,STROKE PLAY,9,in,47,0,47,36,13,13,13,,,,,,,,,,,,,,5,7,6,3,6,4,7,4,5,Heres your Hole19 scorecard You shot 47 at Tortugas Country Club.pdf
+2025-09-07,Tortugas Country Club,STROKE PLAY,9,out,45,45,0,36,13,,13,,,,,5,6,3,6,5,5,3,7,5,,,,,,,,,,Heres your Hole19 scorecard You shot 45 at Tortugas Country Club.pdf
+2025-09-12,Tortugas Country Club,STROKE PLAY,9,out,47,47,0,36,13,,13,,,,,8,6,4,5,5,5,4,4,6,,,,,,,,,,Heres your Hole19 scorecard You shot 47 at Tortugas Country Club 1.pdf
+2025-09-13,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,105,51,54,,12,11,23,,,,,9,5,6,6,6,6,2,7,4,4,7,7,4,8,7,6,4,7,Heres your Hole19 scorecard You shot 105 at Olivos Golf Club BlancaColorada.pdf
+2025-09-20,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,103,52,51,,12,11,23,,,,,9,6,6,4,6,5,4,7,5,4,9,5,4,6,7,5,3,8,Heres your Hole19 scorecard You shot 103 at Olivos Golf Club BlancaColorada 2.pdf
+2025-09-21,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,100,51,49,,12,11,23,,,,,6,6,6,4,7,5,6,6,5,6,6,6,3,4,5,7,5,7,Heres your Hole19 scorecard You shot 100 at Olivos Golf Club BlancaColorada 3.pdf
+2025-09-28,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,99,50,49,72,12,11,23,,,,,5,5,5,4,7,6,4,7,7,5,9,5,3,6,5,6,5,5,Heres your Hole19 scorecard You shot 99 at Olivos Golf Club BlancaColorada 2.pdf
+2025-10-04,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,96,44,52,72,12,11,23,,,,,8,4,5,5,4,5,4,4,5,6,6,6,5,6,6,6,5,6,Heres your Hole19 scorecard You shot 96 at Olivos Golf Club BlancaColorada 2.pdf
+2025-10-10,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,101,48,53,,12,11,23,,,,,6,7,6,2,6,7,3,7,4,3,9,6,4,7,8,7,4,5,Heres your Hole19 scorecard You shot 101 at Olivos Golf Club BlancaColorada 1.pdf
+2025-10-19,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,103,52,51,,12,11,23,,,,,8,5,6,5,5,7,4,6,6,4,8,6,4,5,7,7,3,7,Heres your Hole19 scorecard You shot 103 at Olivos Golf Club BlancaColorada 3.pdf
+2025-11-15,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,103,55,48,,12,11,23,,,,,5,5,5,8,5,7,9,5,6,6,4,7,4,5,6,5,6,5,Heres your Hole19 scorecard You shot 103 at Olivos Golf Club AzulBlanca 1.pdf
+2025-11-23,Cantegril Country Club,STROKE PLAY,18,both,95,49,46,71,12,11,23,,,,,6,7,4,9,3,5,6,4,5,4,5,7,7,4,5,6,4,4,Heres your Hole19 scorecard You shot 95 at Cantegril Country Club.pdf
+2025-11-24,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,104,55,49,,12,11,23,,,,,8,5,7,5,7,5,4,7,7,4,6,8,3,5,6,5,3,9,Heres your Hole19 scorecard You shot 104 at Olivos Golf Club BlancaColorada 1.pdf
+2025-12-06,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,97,51,46,72,13,12,25,,,,,8,6,5,4,6,8,3,6,5,4,6,5,4,7,5,6,4,5,Heres your Hole19 scorecard You shot 97 at Olivos Golf Club BlancaColorada 2.pdf
+2025-12-08,Tortugas Country Club,STROKE PLAY,18,both,98,51,47,72,14,14,28,,,,,7,5,4,6,6,5,5,5,8,5,6,7,4,5,3,6,6,5,Heres your Hole19 scorecard You shot 98 at Tortugas Country Club.pdf
+2025-12-13,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,92,49,43,72,13,12,25,,,,,8,4,4,4,6,8,4,5,6,2,5,5,4,5,6,5,4,7,Heres your Hole19 scorecard You shot 92 at Olivos Golf Club BlancaColorada 1.pdf
+2026-01-07,La Barra GC,STROKE PLAY,18,both,98,48,50,72,19,13,32,64,11,6,3,5,5,6,4,4,5,7,6,6,7,4,5,4,7,5,7,6,5,Heres your Hole19 scorecard You shot 98 at La Barra GC.pdf
+2026-01-17,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,91,45,46,72,14,15,29,77,0,7,0,6,5,6,3,5,6,3,6,5,5,9,4,3,5,6,4,4,6,Heres your Hole19 scorecard You shot 91 at Olivos Golf Club BlancaColorada.pdf
+2026-01-24,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,97,47,50,72,17,21,38,55,11,5,0,6,5,6,5,6,5,4,6,4,5,8,6,5,5,6,6,4,5,Heres your Hole19 scorecard You shot 97 at Olivos Golf Club BlancaColorada.pdf
+2026-01-31,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,95,51,44,72,16,16,32,69,17,2,1,7,4,7,5,5,7,5,7,4,3,7,4,3,5,7,3,6,6,Heres your Hole19 scorecard You shot 95 at Olivos Golf Club BlancaColorada.pdf
+2026-02-07,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,107,51,56,72,17,14,31,38,6,6,2,7,5,7,4,5,6,7,5,5,5,7,6,4,7,8,7,6,6,Heres your Hole19 scorecard You shot 107 at Olivos Golf Club BlancaColorada.pdf
+2026-02-08,Tortugas Country Club,STROKE PLAY,18,both,102,50,52,72,16,15,31,29,6,5,1,7,5,4,6,7,5,5,6,5,5,6,7,5,6,4,6,6,7,Heres your Hole19 scorecard You shot 102 at Tortugas Country Club.pdf
+2026-02-14,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,92,46,46,72,14,15,29,62,6,5,0,6,3,7,4,5,6,3,6,6,6,7,4,4,6,5,5,4,5,Heres your Hole19 scorecard You shot 92 at Olivos Golf Club BlancaColorada.pdf
+2026-02-16,Tortugas Country Club,STROKE PLAY,18,both,110,51,59,72,16,17,33,25,0,6,6,6,6,5,7,6,6,3,5,7,6,7,6,8,5,6,6,9,6,Heres your Hole19 scorecard You shot 110 at Tortugas Country Club.pdf
+2026-02-17,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,95,46,49,72,17,17,34,62,17,2,0,6,6,7,5,4,4,3,6,5,5,7,5,4,6,6,5,3,8,Heres your Hole19 scorecard You shot 95 at Olivos Golf Club BlancaColorada 1.pdf
+2026-02-21,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,96,48,48,72,18,12,30,58,11,3,0,6,6,7,3,7,5,3,6,5,3,9,5,4,5,7,5,4,6,Heres your Hole19 scorecard You shot 96 at Olivos Golf Club BlancaColorada.pdf
+2026-02-27,Tortugas Country Club,STROKE PLAY,18,both,97,47,50,72,18,18,36,71,11,4,2,6,6,6,5,5,5,4,5,5,7,8,4,4,4,5,6,6,6,Heres your Hole19 scorecard You shot 97 at Tortugas Country Club.pdf
+2026-02-28,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,94,47,47,72,17,15,32,46,11,4,1,6,5,6,5,6,6,3,5,5,6,7,6,4,5,5,4,5,5,Heres your Hole19 scorecard You shot 94 at Olivos Golf Club BlancaColorada.pdf
+2026-03-14,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,96,53,43,72,19,16,35,77,11,5,0,7,7,6,4,6,6,5,7,5,4,5,6,4,5,5,5,4,5,Heres your Hole19 scorecard You shot 96 at Olivos Golf Club BlancaColorada 1.pdf
+2026-03-19,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,102,52,50,72,19,17,36,8,11,5,1,6,6,6,5,5,6,3,6,9,5,6,5,3,5,9,6,5,6,Heres your Hole19 scorecard You shot 102 at Olivos Golf Club BlancaColorada.pdf
+2026-03-21,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,94,48,46,71,13,15,28,54,0,3,0,6,5,6,8,4,6,4,3,6,5,6,6,3,5,6,5,5,5,Heres your Hole19 scorecard You shot 94 at Olivos Golf Club AzulBlanca.pdf
+2026-03-23,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,95,47,48,71,16,17,33,54,11,8,0,5,3,10,8,3,5,4,3,6,6,5,7,5,6,5,3,5,6,Heres your Hole19 scorecard You shot 95 at Olivos Golf Club AzulBlanca.pdf
+2026-03-28,Olivos Golf Club (Blanca-Colorada),STABLEFORD,18,both,102,50,52,72,21,21,42,17,11,2,0,7,5,7,4,6,7,4,6,4,5,8,6,5,6,4,6,6,6,Heres your Hole19 scorecard You shot 102 at Olivos Golf Club BlancaColorada 1.pdf
+2026-03-29,Tortugas Country Club,STABLEFORD,18,both,92,50,42,72,16,15,31,64,22,1,1,5,5,4,7,6,7,4,6,6,4,7,5,4,5,3,5,4,5,Heres your Hole19 scorecard You shot 92 at Tortugas Country Club.pdf
+2026-04-02,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,102,49,53,72,18,20,38,54,11,4,1,7,4,4,6,5,7,4,5,7,4,9,6,5,6,6,6,4,7,Heres your Hole19 scorecard You shot 102 at Olivos Golf Club BlancaColorada 2.pdf
+2026-04-04,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,94,49,45,72,18,17,35,46,11,3,1,6,5,7,4,5,5,4,7,6,3,5,5,4,5,7,7,4,5,Heres your Hole19 scorecard You shot 94 at Olivos Golf Club BlancaColorada 1.pdf
+2026-04-11,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,103,54,49,72,18,16,34,8,11,1,0,6,7,6,6,7,7,3,8,4,5,5,5,3,6,7,6,5,7,Heres your Hole19 scorecard You shot 103 at Olivos Golf Club BlancaColorada.pdf
+2026-04-12,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,98,52,46,72,20,16,36,25,17,5,1,7,5,7,4,5,5,6,5,8,4,5,5,3,6,7,5,4,7,Heres your Hole19 scorecard You shot 98 at Olivos Golf Club BlancaColorada 1.pdf
+2026-04-23,Martindale Country Club (18),STROKE PLAY,18,both,107,54,53,72,17,18,35,57,0,3,3,6,7,9,4,7,4,5,5,7,7,5,7,6,6,4,5,8,5,Heres your Hole19 scorecard You shot 107 at Martindale Country Club 18.pdf
+2026-04-25,Olivos Golf Club (Azul-Blanca),STROKE PLAY,18,both,95,47,48,71,17,16,33,31,17,1,4,5,4,5,7,4,6,6,4,6,6,5,6,3,7,4,3,8,6,Heres your Hole19 scorecard You shot 95 at Olivos Golf Club AzulBlanca 1.pdf
+2026-05-01,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,98,50,48,72,18,16,34,31,17,2,1,6,6,8,4,5,6,3,7,5,4,6,7,4,4,8,6,3,6,Heres your Hole19 scorecard You shot 98 at Olivos Golf Club BlancaColorada.pdf
+2026-05-02,Olivos Golf Club (Blanca-Colorada),STROKE PLAY,18,both,100,53,47,72,21,18,39,54,17,5,0,6,5,6,5,8,5,4,9,5,3,5,5,5,5,5,6,5,8,Heres your Hole19 scorecard You shot 100 at Olivos Golf Club BlancaColorada.pdf
